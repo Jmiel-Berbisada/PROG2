@@ -1,0 +1,30 @@
+Test Cases
+
+Test 1:
+Input                Output
+{1, 2, 3, 2, 1}      Palindrome!
+
+Test 2:
+Input                Output
+{5, 4, 4, 5}         Palindrome!
+
+Test 3:
+Input                Output
+{1, 2, 3, 4, 5}      Palindrome!
+
+Test 4:
+Input                Output
+{7}                  Palindrome!
+
+Test 5:
+Input                Output
+{9, 9}               Palindrome!
+
+Test 6:
+Input                Output
+{3, 7}               Palindrome!
+
+Test 7:
+Input                           Output                         
+{1, 2, 3, 4, 5, 4, 3, 2, 1}     Palindrome!
+
